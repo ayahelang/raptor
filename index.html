@@ -1,1 +1,43 @@
-<h1>GitHub Pages <b>raptor</b> sudah aktif 🎉</h1><p>Silakan ganti file ini</p>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Silverhawk — Raptor-style Team Shooter (Web2)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Silverhawk Defender — Team Assault</h1>
+      <div class="hud">
+        <div>Score: <span id="score">0</span></div>
+        <div>Wave: <span id="wave">1</span></div>
+        <div>Lives: <span id="lives">3</span></div>
+      </div>
+    </header>
+
+    <main>
+      <canvas id="gameCanvas" aria-label="Game canvas"></canvas>
+
+      <aside class="controls">
+        <h3>Controls</h3>
+        <ul>
+          <li><strong>Arrow keys</strong> / <strong>A D</strong> — Move</li>
+          <li><strong>Space</strong> — Fire</li>
+          <li><strong>P</strong> — Pause / resume</li>
+          <li><strong>Q</strong> — Toggle ally (wingman) on/off</li>
+        </ul>
+        <button id="btn-start">Start / Restart</button>
+        <div class="muted">Sound: <label><input type="checkbox" id="toggleSound" checked /> on</label></div>
+      </aside>
+    </main>
+
+    <footer>
+      <small>Designed to be lightweight — uses Web Audio for effects, canvas for rendering.</small>
+    </footer>
+  </div>
+
+  <script src="game.js" defer></script>
+</body>
+</html>
